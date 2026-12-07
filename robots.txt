@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://itsairamkumar.github.io/3d-interactive-developer-portfolio/sitemap.xml

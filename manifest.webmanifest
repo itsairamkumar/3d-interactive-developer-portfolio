@@ -1,0 +1,19 @@
+{
+  "name": "A Sairam Kumar Patro — 3D Spatial Journey Portfolio",
+  "short_name": "Sairam Patro 3D",
+  "description": "3D Spatial Interactive Journey Portfolio for A Sairam Kumar Patro — IT Infrastructure & Operations Leader, Software Developer, Database Architect & Cyber Defender.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#FFFFFF",
+  "theme_color": "#B91C1C",
+  "icons": [
+    {
+      "src": "./icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
